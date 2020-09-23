@@ -1,5 +1,3 @@
-# Sox로 오디오 파일 다루기
-
 ## sox installation (Windows, chocolatey)
 $ choco install sox.portable
 
