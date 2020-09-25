@@ -19,3 +19,6 @@ GCS의 유저보이스 삭제하도록
 
 ### Client side CORS 설정 삭제
 Server 상에서 설정했음
+
+### console.logs() 삭제
+client, server에서 불필요한 로그들 삭제하고 필요한 로그들 삽입
