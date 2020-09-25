@@ -2,6 +2,9 @@
 Android는 정상 동작  
 ios에서 보이스 재생부터 되지 않음
 
+## Receipt dialog 문제
+Receipt dialog가 첫 주문 성공시에는 출력되나 두번째부터는 출력되지 않음
+
 ### 도중 중단
 [client]
 1. 녹음 버튼에 X 버튼 추가
