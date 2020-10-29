@@ -11,6 +11,10 @@ Github automatic 배포: server
 2. Config var 추가: GOOGLE_APPLICATION_CREDENTIALS: google-credentials.json
 3. Config var 추가: GOOGLE_CREDENTIALS: {json key파일 내용}
 4. 배포시 buildpack에서 google-credentials.jon 파일 자동 생성하여 설정해줌
+### 실시간 로그 보기
+1. heroku login으로 로그인
+2. heroku apps로 앱 이름 확인
+3. 앱 이름 포함하여 로그확인 명령어: heroku logs --app voice-kiosk-server --tail
 
 ## Netlify
 Github automatic 배포: client
